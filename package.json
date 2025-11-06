@@ -1,0 +1,33 @@
+{
+  "name": "node",
+  "version": "1.0.0",
+  "description": "ecommerce",
+  "homepage": "https://github.com/raghuvarbisht/nodecommerce#readme",
+  "bugs": {
+    "url": "https://github.com/raghuvarbisht/nodecommerce/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raghuvarbisht/nodecommerce.git"
+  },
+  "license": "ISC",
+  "author": "raghuvar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run "
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.3",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
